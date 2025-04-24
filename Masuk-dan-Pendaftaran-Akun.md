@@ -6,3 +6,4 @@ Persyaratan
 
 ***
 Kamu yang sudah memiliki akun Yogyakarta Book Party bisa @🗝️ Langsung Login saja.
+***
