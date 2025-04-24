@@ -5,3 +5,7 @@ Selamat datang di pusat informasi **Yogyakarta Book Party**! Kamu lagi bingung m
 Anggap aja ini seperti peta harta karun ya - cuma bedanya, harta karunnya adalah pengalaman seru dalam dunia literasi! 📚✨
 
 Nah, di sini kamu bakal nemuin tiga panduan utama:
+* Masuk & Daftar Akun 🔑 - Cara gampang buat bikin akun baru atau login ke akunmu yang udah ada
+* Tantangan Reading Habits 📖 - Penasaran sama program seru yang bisa bikin hobi bacamu makin asik? Cek panduan ini!
+* Skema Penerbitan Tulisan ✍️ - Mau tau caranya biar karyamu bisa tampil keren di platform kami? Semua infonya ada di sini!
+Tinggal klik aja panduan yang kamu butuhin. Masih ada yang bikin bingung? Jangan sungkan buat hubungi tim kami ya! Kita selalu siap bantu kamu 24/7. 😊
