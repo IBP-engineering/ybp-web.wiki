@@ -1,1 +1,0 @@
-Hubungi dukungan teknis atau [Kontak](https://github.com/IBP-engineering/ybp-web/wiki/Kontak)  jika Anda memerlukan bantuan.
